@@ -1,21 +1,21 @@
 # Screenshots
 
-### підсумок тестів
+### Automated Test Suite Summary (`pytest -q`)
 
-![підсумок тестів](01_tests.png)
+![Automated test suite output: 15 pytest checks passing](01_tests.png)
 
-### виклик API на підготовлених демо-даних і відповідь
+### FastAPI Endpoint Execution: `POST /v1/ingest` (Semantic Markdown Chunking)
 
-![виклик API на підготовлених демо-даних і відповідь](03_api_call1_post-v1-ingest.png)
+![Swagger UI execution of POST /v1/ingest indexing democorp_expense_policy into 2 chunks across 2 sections with SHA-256 hash](03_api_call1_post-v1-ingest.png)
 
-### виклик API на підготовлених демо-даних і відповідь
+### FastAPI Endpoint Execution: `POST /v1/query` (Hybrid Retrieval + CRAG + Citations)
 
-![виклик API на підготовлених демо-даних і відповідь](03_api_call2_post-v1-query.png)
+![Swagger UI execution of POST /v1/query returning cited answer, CORRECT CRAG action, relevance score, and RRF/reranked candidates](03_api_call2_post-v1-query.png)
 
-### документація API
+### FastAPI Interactive OpenAPI 3.1 Documentation (`/docs`)
 
-![документація API](03_api_docs.png)
+![FastAPI Swagger UI displaying Enterprise Hybrid RAG Service v1.0.0 endpoints and Pydantic v2 data schemas](03_api_docs.png)
 
-### довідка CLI
+### CLI Help & Available Options (`--help`)
 
-![довідка CLI](04_cli_1.png)
+![CLI help output listing --ingest, --query, and --eval options](04_cli_1.png)
